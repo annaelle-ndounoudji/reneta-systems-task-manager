@@ -1,16 +1,129 @@
-# React + Vite
+# Reneta Systems - Gestionnaire de Tâches
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Application web moderne de gestion de tâches avec interface élégante et fonctionnalités complètes.
 
-Currently, two official plugins are available:
+![Reneta Systems](https://img.shields.io/badge/Reneta-Systems-blue)
+![React](https://img.shields.io/badge/React-19-61dafb)
+![Tailwind](https://img.shields.io/badge/Tailwind-v3-38bdf8)
+![DaisyUI](https://img.shields.io/badge/DaisyUI-5.5-5a0ef9)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ✨ Fonctionnalités
 
-## React Compiler
+- ✅ Ajout, édition et suppression de tâches
+- ✅ Marquage des tâches comme complétées
+- ✅ Archivage des tâches
+- ✅ Filtres (Toutes, Actives, Complétées, Archivées)
+- ✅ Dashboard avec statistiques en temps réel
+- ✅ 32 thèmes au choix (light/dark modes)
+- ✅ Persistance locale (localStorage)
+- ✅ Animations et transitions fluides
+- ✅ Interface responsive (mobile & desktop)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🚀 Démarrage rapide
 
-## Expanding the ESLint configuration
+### Prérequis
+- Node.js 18+
+- npm ou yarn
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Installation
+
+```bash
+# Installer les dépendances
+npm install
+
+# Lancer le serveur de développement
+npm run dev
+
+# Ouvrir dans le navigateur
+# L'URL sera affichée dans le terminal (ex: http://localhost:5173)
+```
+
+### Build de production
+
+```bash
+# Créer le build optimisé
+npm run build
+
+# Prévisualiser le build
+npm run preview
+```
+
+## 🛠️ Technologies utilisées
+
+- **React 19** - Framework UI
+- **Vite** - Build tool rapide
+- **Tailwind CSS v3** - Framework CSS utility-first
+- **DaisyUI** - Bibliothèque de composants
+- **Heroicons** - Icônes SVG
+- **LocalStorage API** - Persistance des données
+
+## 📁 Structure du projet
+
+```
+src/
+├── components/         # Composants React
+│   ├── TaskForm.jsx   # Formulaire d'ajout/édition
+│   ├── TaskItem.jsx   # Carte de tâche
+│   ├── TaskList.jsx   # Liste des tâches
+│   ├── FilterBar.jsx  # Barre de filtres
+│   ├── EmptyState.jsx # État vide
+│   └── ThemeSelector.jsx # Sélecteur de thèmes
+├── reducers/          # Reducers pour la gestion d'état
+├── utils/             # Utilitaires et constantes
+├── App.jsx            # Composant principal
+├── App.css            # Styles personnalisés
+└── main.jsx           # Point d'entrée
+```
+
+## 🎨 Personnalisation
+
+### Thèmes disponibles
+L'application propose 32 thèmes DaisyUI dont:
+- Light, Dark
+- Cupcake, Bumblebee, Emerald
+- Synthwave, Cyberpunk, Retro
+- Et bien d'autres...
+
+### Modifier le logo
+Le logo se trouve dans `src/App.jsx` ligne 139-161. C'est un SVG personnalisable.
+
+### Ajouter des animations
+Les animations CSS sont définies dans `src/App.css`. Vous pouvez:
+1. Créer de nouvelles keyframes
+2. Les appliquer aux composants via les classes Tailwind
+
+## 🐛 Résolution de problèmes
+
+### Le CSS ne s'applique pas
+Rafraîchir le navigateur avec `Ctrl+F5` pour vider le cache.
+
+### Mode dark non fonctionnel
+Vérifiez que les styles forcés sont présents dans `src/App.css` avec `!important`.
+
+### Port déjà utilisé
+Vite assignera automatiquement un nouveau port (5174, 5175, etc.).
+
+## 📝 Scripts disponibles
+
+```bash
+npm run dev      # Serveur de développement
+npm run build    # Build de production
+npm run preview  # Prévisualiser le build
+npm run lint     # Linter le code
+```
+
+## 🤝 Contribution
+
+Ce projet a été développé par **Claude Code** pour **Reneta Systems**.
+
+## 📄 Licence
+
+Ce projet est privé et appartient à Reneta Systems.
+
+## 📧 Contact
+
+Pour toute question concernant ce projet, contactez Reneta Systems.
+
+---
+
+**Développé avec ❤️ par Claude Code**
