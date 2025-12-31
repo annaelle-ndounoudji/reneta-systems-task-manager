@@ -1,42 +1,164 @@
-#root {
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 2rem;
-  text-align: center;
-}
-
-.logo {
-  height: 6em;
-  padding: 1.5em;
-  will-change: filter;
-  transition: filter 300ms;
-}
-.logo:hover {
-  filter: drop-shadow(0 0 2em #646cffaa);
-}
-.logo.react:hover {
-  filter: drop-shadow(0 0 2em #61dafbaa);
-}
-
-@keyframes logo-spin {
+/* Animations personnalisées */
+@keyframes slideIn {
   from {
-    transform: rotate(0deg);
+    opacity: 0;
+    transform: translateY(-10px);
   }
   to {
-    transform: rotate(360deg);
+    opacity: 1;
+    transform: translateY(0);
   }
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  a:nth-of-type(2) .logo {
-    animation: logo-spin infinite 20s linear;
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
   }
 }
 
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -1000px 0;
+  }
+  100% {
+    background-position: 1000px 0;
+  }
+}
+
+/* Appliquer les animations aux cartes */
+.stat {
+  animation: scaleIn 0.4s ease-out;
+}
+
+.stat:nth-child(1) {
+  animation-delay: 0.1s;
+}
+
+.stat:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.stat:nth-child(3) {
+  animation-delay: 0.3s;
+}
+
+.stat:nth-child(4) {
+  animation-delay: 0.4s;
+}
+
+/* Animation pour le titre */
+h1 {
+  animation: slideIn 0.6s ease-out;
+}
+
+/* Effet de brillance pour les boutons */
+.btn-primary:not(:disabled):hover,
+.btn-info:not(:disabled):hover {
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-primary:not(:disabled):hover::before,
+.btn-info:not(:disabled):hover::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.3),
+    transparent
+  );
+  animation: shimmer 1.5s infinite;
+}
+
+/* Transition douce pour les checkboxes */
+.checkbox {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  border-width: 3px !important;
+  border-color: hsl(var(--bc) / 0.5) !important;
+  background-color: hsl(var(--b1)) !important;
+}
+
+.checkbox:hover {
+  border-color: hsl(var(--p)) !important;
+  box-shadow: 0 0 0 4px hsl(var(--p) / 0.2);
+}
+
+.checkbox:checked {
+  background-color: hsl(var(--p)) !important;
+  border-color: hsl(var(--p)) !important;
+}
+
+/* Améliorer les inputs */
+.input {
+  border-width: 2px !important;
+  border-color: hsl(var(--bc) / 0.3) !important;
+}
+
+.input:focus {
+  border-color: hsl(var(--p)) !important;
+  border-width: 2px !important;
+  outline: none !important;
+  box-shadow: 0 0 0 3px hsl(var(--p) / 0.2) !important;
+}
+
+/* Améliorer les tooltips */
+.tooltip {
+  --tooltip-tail: 0.25rem;
+  --tooltip-tail-offset: 0.5rem;
+}
+
+/* Effet de profondeur pour les cartes */
 .card {
-  padding: 2em;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-.read-the-docs {
-  color: #888;
+/* Animation pour les badges */
+.badge {
+  transition: all 0.2s ease;
+}
+
+.badge:hover {
+  transform: scale(1.05);
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--bc) / 0.2);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(var(--bc) / 0.3);
 }
